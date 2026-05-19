@@ -2,6 +2,14 @@ Recall Tracker
 
 Recall Tracker is a spaced repetition learning app that helps users remember topics more effectively by scheduling reviews at increasing intervals.
 
+Starting the app:
+1. Clone the repo
+2. cd Study-Recall-Tracking
+3. cd backend & npm install {Same for frontend}
+4. add a supabase database url {direct url}
+5. npm start {for backend and frontend}
+6. frontend url:http://localhost:5173/
+
 Instead of cramming, users can add topics, track their confidence, and review them on a planned schedule: Day 1, Day 3, Day 7, Day 14, and Day 30.
 
 Key Features
